@@ -1,0 +1,152 @@
+(venv) [qkobcfli@useast30 degradation_pipeline]$ cat /home/qkobcfli/domains/degradationindex.org/public_html/wp-content/uploads/degradation-index/top_cities_degradation.json
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-15T17:44:52Z",
+  "next_scheduled": "2027-01-01T00:00:00Z",
+  "hotspots": [
+    {
+      "id": "permian-basin-usa",
+      "name": "Permian Basin",
+      "country": "USA",
+      "driver_slug": "energy-extraction",
+      "driver_label": "Energy Extraction",
+      "metric_value": 412.8,
+      "metric_unit": "kt CH4 / mo",
+      "delta_30d_pct": 6.4,
+      "severity": "critical",
+      "source_name": "US GHG Center (STAC)",
+      "sensor": "EMIT / TROPOMI",
+      "bbox": [
+        -105.0,
+        31.0,
+        -101.0,
+        34.0
+      ],
+      "catalog_url": "https://earth.gov/ghgcenter/api/stac/collections/epa-ch4emission-yeargrid-v2express/items/epa-ch4emission-yeargrid-v2express-2020",
+      "history_12m": [
+        361,
+        365.4,
+        370.2,
+        368.9,
+        374.1,
+        380,
+        385.5,
+        391.2,
+        389,
+        395.4,
+        388,
+        412.8
+      ],
+      "notes": "Point-source and basin-wide methane flux across Delaware and Midland sub-basins.",
+      "rank": 1
+    },
+    {
+      "id": "mato-grosso-bra",
+      "name": "Mato Grosso",
+      "country": "Brazil",
+      "driver_slug": "cattle-methane",
+      "driver_label": "Cattle / Methane",
+      "metric_value": 389.1,
+      "metric_unit": "g CH4 / m2 / mo",
+      "delta_30d_pct": 4.1,
+      "severity": "high",
+      "source_name": "US GHG Center / GOSAT",
+      "sensor": "GOSAT / EMIT",
+      "bbox": [
+        -61.5,
+        -18.0,
+        -50.5,
+        -9.0
+      ],
+      "catalog_url": "https://earth.gov/ghgcenter/api/stac/collections/micasa-carbonflux-monthgrid-v1/items/micasa-carbonflux-monthgrid-v1-202412",
+      "history_12m": [
+        340.2,
+        345,
+        348.8,
+        352.1,
+        355,
+        360.4,
+        364.2,
+        369,
+        371.5,
+        375.8,
+        373.8,
+        389.1
+      ],
+      "notes": "Regional methane and biogenic carbon flux correlated with pastureland and agricultural frontier activity.",
+      "rank": 2
+    },
+    {
+      "id": "riau-province-idn",
+      "name": "Riau Province",
+      "country": "Indonesia",
+      "driver_slug": "palm-deforestation",
+      "driver_label": "Palm Oil / Forest",
+      "metric_value": 18450.0,
+      "metric_unit": "g C / m2 / mo",
+      "delta_30d_pct": 2.9,
+      "severity": "high",
+      "source_name": "CASA-GFED / NASA",
+      "sensor": "MODIS / CASA-GFED",
+      "bbox": [
+        100.0,
+        -1.0,
+        103.5,
+        3.0
+      ],
+      "catalog_url": "https://earth.gov/ghgcenter/api/stac/collections/casagfed-carbonflux-monthgrid-v3/items/casagfed-carbonflux-monthgrid-v3-201712",
+      "history_12m": [
+        14200,
+        14800,
+        15100,
+        14950,
+        15600,
+        16100,
+        16400,
+        16900,
+        17300,
+        17800,
+        17930,
+        18450
+      ],
+      "notes": "Peatland canopy disturbance and heterotrophic carbon flux tracked across coastal concessions.",
+      "rank": 3
+    },
+    {
+      "id": "shanxi-province-chn",
+      "name": "Shanxi Province",
+      "country": "China",
+      "driver_slug": "industrial-coal",
+      "driver_label": "Industrial Coal",
+      "metric_value": 1120.5,
+      "metric_unit": "kt CO2 / mo",
+      "delta_30d_pct": -1.2,
+      "severity": "moderating",
+      "source_name": "ODIAC / Vulcan",
+      "sensor": "OCO-2 / VIIRS Nightlights",
+      "bbox": [
+        110.0,
+        34.5,
+        114.5,
+        40.5
+      ],
+      "catalog_url": "https://earth.gov/ghgcenter/api/stac/collections/odiac-ffco2-monthgrid-v2023/items/odiac-ffco2-monthgrid-v2023-odiac2023_1km_excl_intl_202212",
+      "history_12m": [
+        1190,
+        1185.2,
+        1160.4,
+        1140,
+        1135.8,
+        1150.2,
+        1168,
+        1175.4,
+        1160.1,
+        1142,
+        1134.1,
+        1120.5
+      ],
+      "notes": "Fossil-fuel CO2 combustion density across northern thermal coal and heavy industrial corridors.",
+      "rank": 4
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+    "schema_version": "1.0",
+    "generated_at": "2026-12-09T19:51:27Z",
+    "next_scheduled": "2027-01-01T00:00:00Z",
+    "hotspots": [
+        {
+            "rank": 1,
+            "id": "permian-basin-usa",
+            "name": "Permian Basin",
+            "country": "USA",
+            "driver_slug": "energy-extraction",
+            "driver_label": "Energy Extraction",
+            "metric_value": 412.8,
+            "metric_unit": "kt CH4 / mo",
+            "delta_30d_pct": 6.4,
+            "severity": "critical",
+            "source_name": "US GHG Center (STAC)",
+            "sensor": "EMIT / TROPOMI",
+            "bbox": [
+                -105,
+                31,
+                -101,
+                34
+            ],
+            "catalog_url": "https://earth.gov/ghgcenter",
+            "history_12m": [
+                361,
+                365.4,
+                370.2,
+                368.9,
+                374.1,
+                380,
+                385.5,
+                391.2,
+                389,
+                395.4,
+                388,
+                412.8
+            ],
+            "notes": "Elevated point-source methane plumes detected across Delaware and Midland sub-basins."
+        },
+        {
+            "rank": 2,
+            "id": "mato-grosso-bra",
+            "name": "Mato Grosso",
+            "country": "Brazil",
+            "driver_slug": "cattle-methane",
+            "driver_label": "Cattle / Methane",
+            "metric_value": 389.1,
+            "metric_unit": "ppb CH4 anomaly",
+            "delta_30d_pct": 4.1,
+            "severity": "high",
+            "source_name": "NASA EMIT",
+            "sensor": "ISS Imaging Spectrometer",
+            "bbox": [
+                -61.5,
+                -18,
+                -50.5,
+                -9
+            ],
+            "catalog_url": "https://earth.jpl.nasa.gov/emit/",
+            "history_12m": [
+                340.2,
+                345,
+                348.8,
+                352.1,
+                355,
+                360.4,
+                364.2,
+                369,
+                371.5,
+                375.8,
+                373.8,
+                389.1
+            ],
+            "notes": "Biogenic methane enhancement correlated with intensive pastureland expansion."
+        },
+        {
+            "rank": 3,
+            "id": "riau-province-idn",
+            "name": "Riau Province",
+            "country": "Indonesia",
+            "driver_slug": "palm-deforestation",
+            "driver_label": "Palm Oil / Forest",
+            "metric_value": 18450,
+            "metric_unit": "ha tree cover loss",
+            "delta_30d_pct": 2.9,
+            "severity": "high",
+            "source_name": "NASA MODIS Land Cover",
+            "sensor": "Terra / Aqua MODIS",
+            "bbox": [
+                100,
+                -1,
+                103.5,
+                3
+            ],
+            "catalog_url": "https://modis.gsfc.nasa.gov/data/dataprod/mod12.php",
+            "history_12m": [
+                14200,
+                14800,
+                15100,
+                14950,
+                15600,
+                16100,
+                16400,
+                16900,
+                17300,
+                17800,
+                17930,
+                18450
+            ],
+            "notes": "Peatland drainage and canopy loss concentrated along eastern coastal concessions."
+        },
+        {
+            "rank": 4,
+            "id": "shanxi-province-chn",
+            "name": "Shanxi Province",
+            "country": "China",
+            "driver_slug": "industrial-coal",
+            "driver_label": "Industrial Coal",
+            "metric_value": 1120.5,
+            "metric_unit": "kt CO2 / mo",
+            "delta_30d_pct": -1.2,
+            "severity": "elevated",
+            "source_name": "ODIAC / Vulcan",
+            "sensor": "OCO-2 / VIIRS Nightlights",
+            "bbox": [
+                110,
+                34.5,
+                114.5,
+                40.5
+            ],
+            "catalog_url": "https://db.cger.nies.go.jp/dataset/ODIAC/",
+            "history_12m": [
+                1190,
+                1185.2,
+                1160.4,
+                1140,
+                1135.8,
+                1150.2,
+                1168,
+                1175.4,
+                1160.1,
+                1142,
+                1134.1,
+                1120.5
+            ],
+            "notes": "Slight seasonal dip in thermal coal power plant combustion plumes."
+        }
+    ]
+}
